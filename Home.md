@@ -9,7 +9,7 @@
 -   See the [Functional Requirements](https://github.com/cannaveaceslav/staffapp/wiki/Functional-Requirements)
 
 ### Non Functional requirements
-    See the Non-Functional Requirements
+-   See the [Non-Functional Requirements](https://github.com/cannaveaceslav/staffapp/wiki/Non-Functional-Requirements)
 
 ### Backlog
     See the Project Backlog
