@@ -1,0 +1,11 @@
+|ISSUE|            DESCRIPTION                |
+|FR-1|As a user, I want to log in into app, so that I can use the application|
+|FR-2|As an admin user, I want to add employers to the list of employers in app|
+|FR-3|As an admin user, I want to log in into app, so that I can use the application|
+|FR-4|As an admin user, I want to log in into app, so that I can use the application|
+|FR-5|As an admin user, I want to log in into app, so that I can use the application|
+|FR-6|As an admin user, I want to log in into app, so that I can use the application|
+|FR-7|As an admin user, I want to log in into app, so that I can use the application|
+|FR-8|As an admin user, I want to log in into app, so that I can use the application|
+|FR-9|As an admin user, I want to log in into app, so that I can use the application|
+|FR-10|As an admin user, I want to log in into app, so that I can use the application|
