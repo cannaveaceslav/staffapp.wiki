@@ -1,9 +1,7 @@
 
 
 ### Description
-    See the [Description](https://github.com/cannaveaceslav/staffapp/wiki/Description)
-[https://github.com/cannaveaceslav/staffapp/wiki/Description](123)
-[123](https://github.com/cannaveaceslav/staffapp/wiki/Description)
+    See the [GitHub](https://github.com/)
 ### Why "Staffapp"?
     See why "Staffapp"
 
