@@ -1,12 +1,12 @@
 
 
 ### Description  
-####    See the [GitHub](https://github.com/)
+-   See the [Description](https://github.com/cannaveaceslav/staffapp/wiki/Description)
 ### Why "Staffapp"?
-    See why "Staffapp"
+-   See why ["Staffapp"](https://github.com/cannaveaceslav/staffapp/wiki/Why-%22Staffapp%22)
 
 ### Functional requirements
-    See the Functional Requirements
+-   See the [Functional Requirements](https://github.com/cannaveaceslav/staffapp/wiki/Functional-Requirements)
 
 ### Non Functional requirements
     See the Non-Functional Requirements
