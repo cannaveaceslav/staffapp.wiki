@@ -12,5 +12,5 @@
 -   See the [Non-Functional Requirements](https://github.com/cannaveaceslav/staffapp/wiki/Non-Functional-Requirements)
 
 ### Backlog
-    See the [Project Backlog](https://github.com/cannaveaceslav/staffapp/issues)
+-   See the [Project Backlog](https://github.com/cannaveaceslav/staffapp/issues)
 
