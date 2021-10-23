@@ -1,7 +1,7 @@
 
 
 ### Description
-    See the Description
+    See the [Description of project](https://github.com/cannaveaceslav/staffapp/wiki/Description)
 
 ### Why "Staffapp"?
     See why "Staffapp"
