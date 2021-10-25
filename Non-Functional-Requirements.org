@@ -1,0 +1,14 @@
+|ISSUE|            DESCRIPTION                |
+|NFR-1|The password used for registration should be encrypted|
+|NFR-2|The UI should be responsive|
+|NFR-3|There should be a default Admin user registered in the system|
+|NFR-4|There should be a default employee with the name EMPTY USER registered in the list of employees|
+|NFR-5|The mobile application could be installed on RF scanners (Data collecting terminals) which allows admin to use the scanner|
+|NFR-6|Admin user can add any amount of tables in layout| 
+|NFR-7|Must be a timeout for any session|
+|NFR-9|All the items must be stickered with a small barcode label |
+|NFR-10|Barcode label should have EAN-8 format in order to be easy enter the numbers manually |
+|NFR-11|All the items from the beginning should belong to DEFAULT employee |
+|NFR-12|Mobile app should allow to add a barcode to the item using RF terminal in Edit mode, not only manually|
+|NFR-13** * |The list of items must be grouped by type|
+
