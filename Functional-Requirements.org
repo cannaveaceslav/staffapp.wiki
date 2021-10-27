@@ -1,14 +1,14 @@
 |ISSUE|            DESCRIPTION                |
-|FR-1|As a person, I want to register as a user into app, so that I can use the application|
-|FR-2|As a user, I want to log in and log out the app, so that I can use the application|
-|FR-3|As an admin user, I want to add/edit/delete employees in the list of employees in app|
-|FR-4|As an admin user, I want to add/edit/delete items in the list of items in app|
-|FR-5|As an admin user, I want to add/delete tables by drag and drop, so that I can modify the workplaces at layout of the office|
-|FR-6|As a user, I want to click on the table, so that I can see in popup all the info about employee if table is occupated|
-|FR-7|As an admin user, I want to click on table, so that I can add/edit/delete any user`s item|
-|FR-8|As an admin user, I want to add/delete pictures to users and items|
-|FR-9|As a user I want to choose an employee in a report, so that I can see all the items tied to him|
-|FR-10|As a user I want to choose any item in a report, so that I can see the user which it belongs to|
-|FR-11|As a user I want not to choose any item or employee in a report, so that I can see the full list of users and items|
-|FR-12|As an admin user, I want to scan the item barcode in mobile app, so that I can add the item to employee|
-|FR-13|As a user, I want to scan the item barcode in mobile app, so that I can see who it belongs to|
+|[[https://github.com/cannaveaceslav/staffapp/issues/1][FR-1]]|As a person, I want to register as a user into app, so that I can use the application|
+|[[https://github.com/cannaveaceslav/staffapp/issues/2][FR-2]]|As a user, I want to log in and log out the app, so that I can use the application|
+|[[https://github.com/cannaveaceslav/staffapp/issues/3][FR-3]]|As an admin user, I want to add/edit/delete employees in the list of employees in app|
+|[[https://github.com/cannaveaceslav/staffapp/issues/4][FR-4]]|As an admin user, I want to add/edit/delete items in the list of items in app|
+|[[https://github.com/cannaveaceslav/staffapp/issues/5][FR-5]]|As an admin user, I want to add/delete tables by drag and drop, so that I can modify the workplaces at a layout of the office|
+|[[https://github.com/cannaveaceslav/staffapp/issues/6][FR-6]]|As a user, I want to click on the table, so that I can see in popup all the info about employee if table is occupated|
+|[[https://github.com/cannaveaceslav/staffapp/issues/7][FR-7]]|As an admin user, I want to click on the table, so that I can add/edit/delete any user`s item|
+|[[https://github.com/cannaveaceslav/staffapp/issues/8][FR-8]]|As an admin user, I want to add/delete pictures to users and items|
+|[[https://github.com/cannaveaceslav/staffapp/issues/9][FR-9]]|As a user, I want to choose an employee in a report, so that I can see all the items tied to him|
+|[[https://github.com/cannaveaceslav/staffapp/issues/10][FR-10]]|As a user, I want to choose any item in a report, so that I can see the user to which it belongs|
+|[[https://github.com/cannaveaceslav/staffapp/issues/11][FR-11]]|As a user I want not to choose any item or employee in a report, so that I can see the full list of users and items|
+|[[https://github.com/cannaveaceslav/staffapp/issues/12][FR-12]]|As an admin user, I want to scan the item barcode in the mobile app, so that I can add the item to employee|
+|[[https://github.com/cannaveaceslav/staffapp/issues/13][FR-13]]|As a user, I want to scan the item barcode in the mobile app, so that I can see who it belongs to|
