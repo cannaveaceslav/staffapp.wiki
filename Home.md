@@ -14,3 +14,6 @@
 ### Backlog
 -   See the [Project Backlog](https://github.com/cannaveaceslav/staffapp/issues)
 
+### Viewpoints
+-   See the project`s [Viewpoints](https://github.com/cannaveaceslav/staffapp/wiki/Viewpoints)
+
