@@ -1,10 +1,10 @@
-1. Frontend viewpoint
+## Frontend viewpoint
 [[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Fronend.jpg]]
-2. Backend viewpoint
+## Backend viewpoint
 [[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Backend.jpg]]
-3. Class Domain Viewpoint
+## Class Domain Viewpoint
 [[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/ClassDomain.jpg]]
-4. Class Repository Viewpoint
+## Class Repository Viewpoint
 [[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/ClassRepository.jpg]]
-5. Database Viewpoint
+## Database Viewpoint
 [[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Database.jpg]]
