@@ -1,1 +1,10 @@
-[[https://www.google.ru/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png]]r
+1. Frontend viewpoint
+[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Fronend.jpg]]
+2. Backend viewpoint
+[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Backend.jpg]]
+3. Class Domain Viewpoint
+[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/ClassDomain.jpg]]
+4. Class Repository Viewpoint
+[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/ClassRepository.jpg]]
+5. Database Viewpoint
+[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Database.jpg]]
