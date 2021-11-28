@@ -2,3 +2,5 @@ This page describes how to run and test this application with the current implem
 This implies that the project is not complete, but has some functionality. And This page just describes how to use this functionality. 
 
  [Run application and test registration and login](https://github.com/cannaveaceslav/staffapp/wiki/Run-application-and-test-registration-and-login)
+
+[DB migration](https://github.com/cannaveaceslav/staffapp/wiki/DB-configuration)
