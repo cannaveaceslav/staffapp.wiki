@@ -17,3 +17,9 @@
 ### Viewpoints
 -   See the project`s [Viewpoints](https://github.com/cannaveaceslav/staffapp/wiki/Viewpoints)
 
+### How to...
+-   See the project`s [How to...](https://github.com/cannaveaceslav/staffapp/wiki/How-to...)
+
+
+
+
