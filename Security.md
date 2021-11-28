@@ -4,15 +4,15 @@ The spring security allows using only "/registration/**" endpoint without authen
 
 Start page automatically redirect users to /login view
 
-*    protected void configure(HttpSecurity http) throws Exception {
-*         http
-*                 .csrf().disable()
-*                 .authorizeRequests()
-*                     .antMatchers("/registration/**")
-*                     .permitAll()
-*                 .anyRequest()
-*                 .authenticated().and()
-*                 .formLogin();
-*     }
+* `*    protected void configure(HttpSecurity http) throws Exception {`
+* `*         http`
+* `*                 .csrf().disable()`
+* `*                 .authorizeRequests()`
+* `*                     .antMatchers("/registration/**")`
+* `*                     .permitAll()`
+* `*                 .anyRequest()`
+* `*                 .authenticated().and()`
+* `*                 .formLogin();`
+* `*     }`
 
 
