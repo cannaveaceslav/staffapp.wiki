@@ -3,4 +3,6 @@ This implies that the project is not complete, but has some functionality. And T
 
  [Run application and test registration and login](https://github.com/cannaveaceslav/staffapp/wiki/Run-application-and-test-registration-and-login)
 
-[DB migration](https://github.com/cannaveaceslav/staffapp/wiki/DB-configuration)
+ [DB migration](https://github.com/cannaveaceslav/staffapp/wiki/DB-configuration)
+
+ [Logging](https://github.com/cannaveaceslav/staffapp/wiki/Logging)
