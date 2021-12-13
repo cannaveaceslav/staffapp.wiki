@@ -2,6 +2,9 @@
 
 ### Description  
 -   See the [Description](https://github.com/cannaveaceslav/staffapp/wiki/Description)
+
+### The prototype
+-   See the [Prototype](https://github.com/cannaveaceslav/staffapp/wiki/Prototype)
 ### Why "Staffapp"?
 -   See why ["Staffapp"](https://github.com/cannaveaceslav/staffapp/wiki/Why-%22Staffapp%22)
 
