@@ -9,4 +9,6 @@ This implies that the project is not complete, but has some functionality. And T
 
  [Security](https://github.com/cannaveaceslav/staffapp/wiki/Security)
 
- [Run application and test registration and login](https://github.com/cannaveaceslav/staffapp/wiki/Run-application-and-test-registration-and-login)
+ [Run Backend](https://github.com/cannaveaceslav/staffapp/wiki/Run-application-and-test-registration-and-login)
+
+ [Run Frontend](https://github.com/cannaveaceslav/staffapp/wiki/Run-Frontend)
