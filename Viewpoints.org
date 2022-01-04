@@ -1,5 +1,5 @@
 **  Frontend viewpoint
-[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Fronend.jpg]]
+[[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Frontend-2.jpg]]
 ** Backend viewpoint
 [[https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Backend.jpg]]
 ** Class Domain Viewpoint
