@@ -17,3 +17,5 @@ This implies that the project is not complete, but has some functionality. And T
 
  [Integration](https://github.com/cannaveaceslav/staffapp/wiki/Integration)
 
+ [Admin Panel](https://github.com/cannaveaceslav/staffapp/wiki/Admin-Panel)
+
