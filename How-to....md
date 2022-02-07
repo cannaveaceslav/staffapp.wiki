@@ -5,6 +5,8 @@ This implies that the project is not complete, but has some functionality. And T
 
  [DB migration](https://github.com/cannaveaceslav/staffapp/wiki/DB-configuration)
 
+ [Authentication](https://github.com/cannaveaceslav/staffapp/wiki/Authentication)
+
  [Logging](https://github.com/cannaveaceslav/staffapp/wiki/Logging)
 
  [Security](https://github.com/cannaveaceslav/staffapp/wiki/Security)
@@ -14,3 +16,4 @@ This implies that the project is not complete, but has some functionality. And T
  [Run Frontend](https://github.com/cannaveaceslav/staffapp/wiki/Run-Frontend)
 
  [Integration](https://github.com/cannaveaceslav/staffapp/wiki/Integration)
+
