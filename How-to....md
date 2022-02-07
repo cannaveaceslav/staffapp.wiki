@@ -15,8 +15,6 @@ This implies that the project is not complete, but has some functionality. And T
 
  [Run Frontend](https://github.com/cannaveaceslav/staffapp/wiki/Run-Frontend)
 
- [Integration](https://github.com/cannaveaceslav/staffapp/wiki/Integration)
-
  [Admin Panel](https://github.com/cannaveaceslav/staffapp/wiki/Admin-Panel)
 
  [Rest API integration](https://github.com/cannaveaceslav/staffapp/wiki/REST-API-Integration)
