@@ -1,3 +1,2 @@
-![Flow diagram](https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Mobile_diagram.svg)
+![Flow diagram](https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Mobile_diagram.jpg)
 
-![d](https://github.com/cannaveaceslav/staffapp/blob/main/pictures/Mobile_diagram.svg)
