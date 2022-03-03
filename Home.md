@@ -22,7 +22,7 @@
 -   See the project`s [Viewpoints](https://github.com/cannaveaceslav/staffapp/wiki/Viewpoints)
 
 ### Mobile application
--   See the Mobile application overview and functional description [Mobile application] (https://github.com/cannaveaceslav/staffapp/wiki/Mobile-application)
+-   See the Mobile application overview and functional description [Mobile application](https://github.com/cannaveaceslav/staffapp/wiki/Mobile-application)
 
 ### How to...
 -   See the project`s [How to...](https://github.com/cannaveaceslav/staffapp/wiki/How-to...)
